@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: AI标书系统SaaS私有部署版本
+display_name_en: AI Bid SaaS Private Deployment
+short_description: 找标、拆标、写标、查标，人审核定稿
+description: 辅助找标、拆标、写标、查标；私有部署和自动推送需另行建设验证。
+default_prompt: 使用 $ai-bid-saas-private-deployment 协助找标、拆标、写标或查标，保留依据并由人审核定稿。
+examples_zh:
+- 按我的地区、行业和金额要求查找近期招标商机，列出原文和待核验事项。
+- 解读我提供的招标文件，逐条整理评分点、资质要求和废标风险，标注原文位置。
+- 依据招标文件和企业资料起草技术标及商务标，并检查遗漏、签字盖章和风险。
+examples_en:
+- Find recent tender opportunities matching my region, industry and budget, with sources
+  and items to verify.
+- Analyze my tender document for scoring, qualifications and disqualification risks,
+  citing source locations.
+- Draft technical and commercial bid sections from supplied materials, then review
+  omissions and signature risks.
+interface:
+  display_name: AI标书系统SaaS私有部署版本
+  short_description: 找标、拆标、写标、查标，人审核定稿
+  default_prompt: 使用 $ai-bid-saas-private-deployment 协助找标、拆标、写标或查标，保留依据并由人审核定稿。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
